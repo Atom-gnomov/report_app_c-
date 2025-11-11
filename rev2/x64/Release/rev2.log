@@ -1,0 +1,337 @@
+﻿  rev2.cpp
+C:\Users\gorba\source\repos\rev2\rev2\rev2.cpp(8,9): warning C4005: NOMINMAX: изменение макроопределения
+      C:\Users\gorba\source\repos\rev2\rev2\rev2.cpp(8,9):
+      "NOMINMAX" ранее объявлен в командной строке
+  
+C:\Users\gorba\source\repos\rev2\rev2\rev2.cpp(9,9): warning C4005: WIN32_LEAN_AND_MEAN: изменение макроопределения
+      C:\Users\gorba\source\repos\rev2\rev2\rev2.cpp(9,9):
+      "WIN32_LEAN_AND_MEAN" ранее объявлен в командной строке
+  
+C:\Users\gorba\source\repos\rev2\rev2\rev2.cpp(21,9): warning C4005: CURL_STATICLIB: изменение макроопределения
+      C:\Users\gorba\source\repos\rev2\rev2\rev2.cpp(21,9):
+      "CURL_STATICLIB" ранее объявлен в командной строке
+  
+  Поиск библиотек
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\zlib.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Ws2_32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Iphlpapi.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Crypt32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Secur32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Bcrypt.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Normaliz.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Advapi32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\kernel32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\user32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\gdi32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\winspool.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\comdlg32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\shell32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\ole32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\oleaut32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\uuid.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\odbc32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\odbccp32.lib:
+      Поиск C:\vcpkg\installed\x64-windows\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows\lib\zlib.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\libcpmt.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\LIBCMT.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\OLDNAMES.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\libvcruntime.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\ucrt\x64\libucrt.lib:
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\zlib.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Ws2_32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Iphlpapi.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Crypt32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Secur32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Bcrypt.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Normaliz.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Advapi32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\kernel32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\user32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\gdi32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\winspool.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\comdlg32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\shell32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\ole32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\oleaut32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\uuid.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\odbc32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\odbccp32.lib:
+      Поиск C:\vcpkg\installed\x64-windows\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows\lib\zlib.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\libcpmt.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\LIBCMT.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\OLDNAMES.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\libvcruntime.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\ucrt\x64\libucrt.lib:
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\zlib.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Ws2_32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Iphlpapi.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Crypt32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Secur32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Bcrypt.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Normaliz.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Advapi32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\kernel32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\user32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\gdi32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\winspool.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\comdlg32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\shell32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\ole32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\oleaut32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\uuid.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\odbc32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\odbccp32.lib:
+      Поиск C:\vcpkg\installed\x64-windows\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows\lib\zlib.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\libcpmt.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\LIBCMT.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\OLDNAMES.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\libvcruntime.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\ucrt\x64\libucrt.lib:
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\zlib.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Ws2_32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Iphlpapi.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Crypt32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Secur32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Bcrypt.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Normaliz.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Advapi32.lib:
+  Поиск библиотек завершен
+  Поиск библиотек
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\zlib.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Ws2_32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Iphlpapi.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Crypt32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Secur32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Bcrypt.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Normaliz.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Advapi32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\kernel32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\user32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\gdi32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\winspool.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\comdlg32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\shell32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\ole32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\oleaut32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\uuid.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\odbc32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\odbccp32.lib:
+      Поиск C:\vcpkg\installed\x64-windows\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows\lib\zlib.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\libcpmt.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\LIBCMT.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\OLDNAMES.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\libvcruntime.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\ucrt\x64\libucrt.lib:
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\zlib.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Ws2_32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Iphlpapi.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Crypt32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Secur32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Bcrypt.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Normaliz.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Advapi32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\kernel32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\user32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\gdi32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\winspool.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\comdlg32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\shell32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\ole32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\oleaut32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\uuid.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\odbc32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\odbccp32.lib:
+      Поиск C:\vcpkg\installed\x64-windows\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows\lib\zlib.lib:
+  Поиск библиотек завершен
+  Поиск библиотек
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\zlib.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Ws2_32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Iphlpapi.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Crypt32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Secur32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Bcrypt.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Normaliz.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Advapi32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\kernel32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\user32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\gdi32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\winspool.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\comdlg32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\shell32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\ole32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\oleaut32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\uuid.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\odbc32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\odbccp32.lib:
+      Поиск C:\vcpkg\installed\x64-windows\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows\lib\zlib.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\libcpmt.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\LIBCMT.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\OLDNAMES.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\libvcruntime.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\ucrt\x64\libucrt.lib:
+  Поиск библиотек завершен
+  Поиск библиотек
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\zlib.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Ws2_32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Iphlpapi.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Crypt32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Secur32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Bcrypt.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Normaliz.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Advapi32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\kernel32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\user32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\gdi32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\winspool.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\comdlg32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\shell32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\ole32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\oleaut32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\uuid.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\odbc32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\odbccp32.lib:
+      Поиск C:\vcpkg\installed\x64-windows\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows\lib\zlib.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\libcpmt.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\LIBCMT.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\OLDNAMES.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\libvcruntime.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\ucrt\x64\libucrt.lib:
+  Поиск библиотек завершен
+  Создание кода
+  0 of 595 functions ( 0.0%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Создание кода завершено
+  Поиск библиотек
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\zlib.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Ws2_32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Iphlpapi.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Crypt32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Secur32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Bcrypt.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Normaliz.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Advapi32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\kernel32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\user32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\gdi32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\winspool.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\comdlg32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\shell32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\ole32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\oleaut32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\uuid.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\odbc32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\odbccp32.lib:
+      Поиск C:\vcpkg\installed\x64-windows\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows\lib\zlib.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\libcpmt.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\LIBCMT.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\OLDNAMES.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\libvcruntime.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\ucrt\x64\libucrt.lib:
+  Поиск библиотек завершен
+  Поиск библиотек
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\zlib.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Ws2_32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Iphlpapi.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Crypt32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Secur32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Bcrypt.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Normaliz.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Advapi32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\kernel32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\user32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\gdi32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\winspool.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\comdlg32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\shell32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\ole32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\oleaut32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\uuid.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\odbc32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\odbccp32.lib:
+      Поиск C:\vcpkg\installed\x64-windows\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows\lib\zlib.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\libcpmt.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\LIBCMT.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\OLDNAMES.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\libvcruntime.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\ucrt\x64\libucrt.lib:
+  Поиск библиотек завершен
+  Поиск библиотек
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\zlib.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Ws2_32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Iphlpapi.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Crypt32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Secur32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Bcrypt.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Normaliz.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Advapi32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\kernel32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\user32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\gdi32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\winspool.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\comdlg32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\shell32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\ole32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\oleaut32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\uuid.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\odbc32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\odbccp32.lib:
+      Поиск C:\vcpkg\installed\x64-windows\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows\lib\zlib.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\libcpmt.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\LIBCMT.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\OLDNAMES.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\libvcruntime.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\ucrt\x64\libucrt.lib:
+  Поиск библиотек завершен
+  Поиск библиотек
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows-static\lib\zlib.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Ws2_32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Iphlpapi.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Crypt32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Secur32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Bcrypt.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Normaliz.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\Advapi32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\kernel32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\user32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\gdi32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\winspool.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\comdlg32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\shell32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\ole32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\oleaut32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\uuid.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\odbc32.lib:
+      Поиск C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64\odbccp32.lib:
+      Поиск C:\vcpkg\installed\x64-windows\lib\libcurl.lib:
+      Поиск C:\vcpkg\installed\x64-windows\lib\zlib.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\libcpmt.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\LIBCMT.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\OLDNAMES.lib:
+      Поиск C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\lib\x64\libvcruntime.lib:
+  Поиск библиотек завершен
+  rev2.vcxproj -> C:\Users\gorba\source\repos\rev2\x64\Release\rev2.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
